@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#991B1B"/></linearGradient></defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="80" y="90" width="260" height="48" rx="6" fill="#FACC15"/>
+  <text x="210" y="122" font-family="sans-serif" font-size="22" font-weight="bold" fill="#111827" text-anchor="middle">BUSINESS</text>
+  <text x="80" y="260" font-family="sans-serif" font-size="48" font-weight="bold" fill="#FFFFFF">भारत-कनाडा ट्रेड डील पर नई</text>
+  <text x="80" y="332" font-family="sans-serif" font-size="48" font-weight="bold" fill="#FFFFFF">वार्ता शुरू, जानिए</text>
+  <text x="80" y="404" font-family="sans-serif" font-size="48" font-weight="bold" fill="#FFFFFF">द्विपक्षीय व्यापार और आर्थिक</text>
+  <text x="80" y="590" font-family="sans-serif" font-size="28" font-weight="bold" fill="#FACC15">NEWS YATRA • देश-दुनिया की ताज़ा ख़बर</text>
+</svg>
